@@ -108,25 +108,6 @@ Built with **Python, Scikit-learn, KNN, SMOTE, Streamlit, Pandas, and Plotly**. 
 
 ---
 
-## 🔥 GitHub Streak
-
-<div align="center">
-
-<img width="88%" src="https://streak-stats.demolab.com?user=Shreekp16&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-<img width="88%" src="https://github-readme-activity-graph.vercel.app/graph?username=Shreekp16&theme=github-dark&hide_border=true"/>
-
-</div>
----
-
 ## 📫 Connect With Me
 
 <div align="center">
