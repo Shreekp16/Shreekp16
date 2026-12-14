@@ -43,7 +43,7 @@
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://shreenath-pangal.netlify.app/">
+<a href="https://shreenathpangal.onrender.com">
   <img src="https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
